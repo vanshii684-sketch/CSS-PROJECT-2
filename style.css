@@ -1,0 +1,79 @@
+body{
+    background-color: black;
+}
+.first{
+    background-color: rgb(9, 9, 70);
+    text-align: center;
+    padding : 20px;
+}
+.firstt{
+    color : cyan;
+}
+.firsttt{
+    color : white;
+
+}
+.sec{
+    background-color: rgb(19, 19, 240);
+    text-align: center;
+    margin: 0px;
+    padding: 10px;
+}
+a{
+    color: white;
+    padding: 2px;
+}
+.third{
+    background-color: rgb(9, 9, 70);
+    padding:30px;
+    text-align: center;
+    margin:80px ;
+}
+.thirdd{
+    color:aqua
+}
+.thirddd{
+    color: white;
+}
+.four{
+    background-color: rgb(9, 9, 70);
+    padding:30px;
+    text-align: center;
+    margin:80px ;
+}
+.fourr{
+    color:aqua
+}
+.fourrr{
+    color: white;
+}
+.five{
+    background-color: rgb(9, 9, 70);
+    padding:30px;
+    text-align: center;
+    margin:80px ;
+}
+.fivee{
+    color:aqua
+}
+.fiveee{
+    color: white;
+}
+.six{
+    background-color: rgb(9, 9, 70);
+    padding:30px;
+    text-align: center;
+    margin:80px ;
+}
+.sixx{
+    color:aqua
+}
+.sixxx{
+    color: white;
+}
+.seven{
+     background-color: rgb(9, 9, 70);
+    text-align: center;
+    padding : 1px;
+    color: white;
+}
